@@ -1,4 +1,5 @@
 **Inhaltsverzeichnis**
+
  * Einleitung
  * Projektumfeld
    * Projektziel
@@ -15,14 +16,17 @@
    * Prototyp
  * Implementierung    
 
-**Tabellenverzeichnis **
+**Tabellenverzeichnis**
+
  * Tabelle 1: Zeitliche Soll-Planung der Projektphasen    
  * Tabelle 2: Berechnung des Gemeinkostenanteils pro Entwickler    
  * Tabelle 3: Berechnung des Gemeinkostenanteils  pro Techniker    
  * Tabelle 4: Übersicht Teilkostenanteil der Entwickler    
  * Tabelle 6: Berechnung des internen Stundensatzes  der Entwickler    
- * Tabelle 7: Berechnung des internen Stundensatzes  der Techniker    
+ * Tabelle 7: Berechnung des internen Stundensatzes  der Techniker  
+  
 **Abbildungsverzeichnis **
+
  * Abbildung 1 - LOLIN32 Microcontroller, Pin Mapping und Waveshare 7,5” Display-E-Paper    
  * Abbildung 2 - Fertig gelöteter Microcontroller    
  * Abbildung 4 - Female - Male Jumper Kabel    
