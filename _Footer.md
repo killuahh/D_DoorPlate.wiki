@@ -25,7 +25,7 @@
  * Tabelle 6: Berechnung des internen Stundensatzes  der Entwickler    
  * Tabelle 7: Berechnung des internen Stundensatzes  der Techniker  
   
-**Abbildungsverzeichnis **
+**Abbildungsverzeichnis**
 
  * Abbildung 1 - LOLIN32 Microcontroller, Pin Mapping und Waveshare 7,5” Display-E-Paper    
  * Abbildung 2 - Fertig gelöteter Microcontroller    
