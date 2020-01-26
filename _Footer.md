@@ -1,29 +1,12 @@
 
-* ### `Einleitung                             `
+* ### `Einleitung                         `
   * #### Projektumfeld
-    1. Kurze Vorstellungdes Ausbildungsbetriebs (Geschäftsfeld, Mitarbeiterzahl usw.)
-    2. Werist Auftraggeber/Kunde des Projekts?
   * #### Projektziel
-    1. Worum geht es eigentlich?
-    2. Was soll erreicht werden?
-  * #### Projektbegründung
-    1. Warum ist das Projekt sinnvoll(z.B. Kosten-oder Zeitersparnis, weniger Fehler)?
-    2. Was ist die Motivation hinter dem Projekt?
+  * #### Projektbegründung 
   * #### Projektschnittstellen
-    1. Mit welchen anderen Systemen interagiert die Anwendung (technische Schnittstellen)?
-    2. Wer genehmigt das Projekt bzw. stellt Mittel zur Verfügung?
-    3. Wer sind die Benutzer der Anwendung?
-    4. Wem muss das Ergebnis präsentiert werden?
   * #### Projektabgrenzung
-    1. Was ist explizit nicht Teil des Projekts (insb. bei Teilprojekten)?
 * ### `Projektplanung`
   * #### Projektphasen
-    1. In welchem Zeitraum und unter welchen Rahmenbedingungen (z.B. Tagesarbeitszeit) findet das Projekt statt?  
-    2. Verfeinerung der Zeitplanung, die bereits im Projektantrag vorgestellt wurde
-Beispiel
-Tabelle 1zeigt ein Beispiel für eine grobe Zeitplanung 1.
-Eine detailliertere Zeitplanung ist in Tabelle 5in Anhang A1zu sehen.
-![](C:\Users\windl\Downloads)
    * #### Abweichungen vom Projektantrag
    * #### Ressourcenplanung
    * #### Entwicklungsprozess
