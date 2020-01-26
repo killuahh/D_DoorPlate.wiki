@@ -1,18 +1,28 @@
 
 ### (DTS) Digitales Türschild 
-****Inhaltsverzeichnis****
-* Abbildungsverzeichnis
-* Tabellenverzeichnis 
-* Verzeichnis der Listings 
-* Abkürzungsverzeichnis
-* Einleitung
+
+`Einleitung`
   * Projektumfeld
+    * Kurze Vorstellungdes Ausbildungsbetriebs (Geschäftsfeld, Mitarbeiterzahl usw.)
+    * Werist Auftraggeber/Kunde des Projekts?
   * Projektziel
+    * Worum geht es eigentlich?
+    * Was soll erreicht werden?
   * Projektbegründung
+    * Warum ist das Projekt sinnvoll(z.B. Kosten-oder Zeitersparnis, weniger Fehler)?
+    * Was ist die Motivation hinter dem Projekt?
   * Projektschnittstellen
+    * Mit welchen anderen Systemen interagiert die Anwendung (technische Schnittstellen)?
+    * Wer genehmigt das Projekt bzw. stellt Mittel zur Verfügung?
+    * Wer sind die Benutzer der Anwendung?
+    * Wem muss das Ergebnis präsentiert werden?
   * Projektabgrenzung
-* Projektplanung
+    * Was ist explizit nicht Teil des Projekts (insb. bei Teilprojekten)?
+`Projektplanung`
   * Projektphasen
+    * In welchem Zeitraum und unter welchen Rahmenbedingungen (z.B. Tagesarbeitszeit) findet das Projekt statt?  
+    * Verfeinerung der Zeitplanung, die bereits im Projektantrag vorgestellt wurde
+
   * Abweichungen vom Projektantrag
   * Ressourcenplanung
   * Entwicklungsprozess
