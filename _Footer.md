@@ -6,8 +6,8 @@
  * Abkürzungsverzeichnis
  1. Einleitung
    1.1 Projektumfeld
-   2. Projektziel
-   3. Projektbegründung
+   1.2 Projektziel
+   1.3 Projektbegründung
    4. Projektschnittstellen
    5. Projektabgrenzung
  * Projektplanung121Projektphasen122Abweichungen vom Projektantrag223Ressourcenplanung224Entwicklungsprozess23Analysephase231Ist-Analyse232Wirtschaftlichkeitsanalyse2321Make or Buy-Entscheidung2322Projektkosten2323Amortisationsdauer333Nutzwertanalyse434Anwendungsfälle435Qualitätsanforderungen436Lastenheft/Fachkonzept44Entwurfsphase441Zielplattform442Architekturdesign443Entwurf der Benutzeroberfläche544Datenmodell545Geschäftslogik546Maßnahmen zur Qualitätssicherung647Pflichtenheft/Datenverarbeitungskonzept65Implementierungsphase651Implementierung der Datenstrukturen6
