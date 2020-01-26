@@ -9,7 +9,7 @@
   * Projektbegründung
   * Projektschnittstellen
   * Projektabgrenzung
-* [Projektplanung](https://github.com/killuahh/D_DoorPlate/wiki#projektplanung-----------------------------)
+* [Projektplanung](https://github.com/killuahh/D_DoorPlate/wiki#projektplanung)
   * Projektphasen
   * Abweichungen vom Projektantrag
   * Ressourcenplanung
