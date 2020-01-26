@@ -27,7 +27,7 @@ Eine detailliertere Zeitplanung ist in Tabelle 5in Anhang A1zu sehen.
    * Abweichungen vom Projektantrag
    * Ressourcenplanung
    * Entwicklungsprozess
-* Analysephase
+* #### `Analysephase`
   * Ist-Analyse
   * Wirtschaftlichkeitsanalyse
     * Make or Buy-Entscheidung
@@ -37,7 +37,7 @@ Eine detailliertere Zeitplanung ist in Tabelle 5in Anhang A1zu sehen.
   * Anwendungsfälle
   * Qualitätsanforderungen
   * Lastenheft/Fachkonzept
-* Entwurfsphase
+* #### `Entwurfsphase`
   * Zielplattform
   * Architekturdesign
   * Entwurf der Benutzeroberfläche
@@ -45,20 +45,20 @@ Eine detailliertere Zeitplanung ist in Tabelle 5in Anhang A1zu sehen.
   * Geschäftslogik
   * Maßnahmen zur Qualitätssicherung
   * Pflichtenheft/Datenverarbeitungskonzept
-* Implementierungsphase
+* #### `Implementierungsphase`
   * Implementierung der Datenstrukturen
   * Implementierung der Benutzeroberfläche
   * Implementierung der Geschäftslogik
-* Abnahmephase
-* Einführungsphase
-* Dokumentation
-* Fazit
+* #### `Abnahmephase`
+* #### `Einführungsphase`
+* #### `Dokumentation`
+* #### `Fazit`
   * Soll-/Ist-Vergleich
   * Lessons Learned
   * Ausblick
-* Literaturverzeichnis
-* Eidesstattliche Erklärung
-* Anhang
+* #### `Literaturverzeichnis`
+* #### `Eidesstattliche Erklärung`
+* #### `Anhang`
   * A1 Detaillierte Zeitplanung
   * A2 Lastenheft (Auszug)
   * A3 Use-Case-Diagramm
@@ -72,41 +72,3 @@ Eine detailliertere Zeitplanung ist in Tabelle 5in Anhang A1zu sehen.
   * A11 Klasse: ComparedNaturalModuleInformation
   * A12 Klassendiagramm
   * A13 Benutzerdokumentation (Auszug)
-
-****Abbildungsverzeichnis****
-  * Abbildung 1:  Use-Case-Diagramm
-  * Abbildung 2:  Entity-Relationship-Model
-  * Abbildung 3:  Tabellenmodell
-  * Abbildung 4:  Prozess des Einlesens eines Moduls
-  * Abbildung 5:  Liste der Module mit Filtermöglichkeiten
-  * Abbildung 6:  Anzeige der Übersichtsseite einzelner Module
-  * Abbildung 7:  Anzeige und Filterung der Module nach Tags
-  * Abbildung 8:  Liste der Module mit Filtermöglichkeiten
-  * Abbildung 9:  Auszug aus der Entwicklerdokumentation mit PHPDoc
-  * Abbildung 10: Aufruf des Testfalls auf der Konsole
-  * Abbildung 11: Klassendiagramm
-  * Abbildung 12: Auszug aus der Benutzerdokumentation
-
-****Tabellenverzeichnis****
-  * Tabelle 1: Grobe Zeitplanung 
-  * Tabelle 2: Kostenaufstellung
-  * Tabelle 3: Entscheidungsmatrix
-  * Tabelle 4: Soll-/Ist-Vergleich
-  * Tabelle 5: Detaillierte Zeitplanung  
-
-****Verzeichnis der Listings****
-  * Listing 1: Testklasse 
-  * Listing 2: Klasse ComparedNaturalModuleInformation
-
-****Abkürzungsverzeichnis****
-  * API:  Application Programming Interface
-  * CSV:  Comma Separated Values
-  * EPK:  Ereignisgesteuerte Prozesskette
-  * ERM   Entity Relationship Model
-  *  GUI:  Graphical User Interface
-  * HTML: Hypertext Markup Language
-  * MVC:  Model View Controller
-  * PHP:  PHP Hypertext Preprocessor
-  * SQL:  Structured Query Language
-  * SVN:  Subversion
-  * XML:  Extensible Markup Language
