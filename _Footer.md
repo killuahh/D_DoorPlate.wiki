@@ -6,38 +6,38 @@
 * Verzeichnis der Listings 
 * Abkürzungsverzeichnis
 * Einleitung
- * Projektumfeld
- * Projektziel
- * Projektbegründung
- * Projektschnittstellen
- * Projektabgrenzung
+  * Projektumfeld
+  * Projektziel
+  * Projektbegründung
+  * Projektschnittstellen
+  * Projektabgrenzung
 * Projektplanung
- * Projektphasen
- * Abweichungen vom Projektantrag
- * Ressourcenplanung
- * Entwicklungsprozess
+  * Projektphasen
+  * Abweichungen vom Projektantrag
+  * Ressourcenplanung
+  * Entwicklungsprozess
 * Analysephase
- * Ist-Analyse
- * Wirtschaftlichkeitsanalyse
-  * Make or Buy-Entscheidung
-  * Projektkosten
-  * Amortisationsdauer
- * Nutzwertanalyse
- * Anwendungsfälle
- * Qualitätsanforderungen
- * Lastenheft/Fachkonzept
+  * Ist-Analyse
+  * Wirtschaftlichkeitsanalyse
+    * Make or Buy-Entscheidung
+    * Projektkosten
+    * Amortisationsdauer
+  * Nutzwertanalyse
+  * Anwendungsfälle
+  * Qualitätsanforderungen
+  * Lastenheft/Fachkonzept
 * Entwurfsphase
- * Zielplattform
- * Architekturdesign
- * Entwurf der Benutzeroberfläche
- * Datenmodell
- * Geschäftslogik
- * Maßnahmen zur Qualitätssicherung
- * Pflichtenheft/Datenverarbeitungskonzept
+  * Zielplattform
+  * Architekturdesign
+  * Entwurf der Benutzeroberfläche
+  * Datenmodell
+  * Geschäftslogik
+  * Maßnahmen zur Qualitätssicherung
+  * Pflichtenheft/Datenverarbeitungskonzept
 * Implementierungsphase
- * Implementierung der Datenstrukturen
- * Implementierung der Benutzeroberfläche
- * Implementierung der Geschäftslogik
+  * Implementierung der Datenstrukturen
+  * Implementierung der Benutzeroberfläche
+  * Implementierung der Geschäftslogik
 * Abnahmephase
 * Einführungsphase
 * Dokumentation
