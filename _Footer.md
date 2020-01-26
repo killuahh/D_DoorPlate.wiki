@@ -4,22 +4,22 @@
     1. Kurze Vorstellungdes Ausbildungsbetriebs (Geschäftsfeld, Mitarbeiterzahl usw.)
     2. Werist Auftraggeber/Kunde des Projekts?
   * #### Projektziel
-    * Worum geht es eigentlich?
-    * Was soll erreicht werden?
+    1. Worum geht es eigentlich?
+    2. Was soll erreicht werden?
   * #### Projektbegründung
-    * Warum ist das Projekt sinnvoll(z.B. Kosten-oder Zeitersparnis, weniger Fehler)?
-    * Was ist die Motivation hinter dem Projekt?
+    1. Warum ist das Projekt sinnvoll(z.B. Kosten-oder Zeitersparnis, weniger Fehler)?
+    2. Was ist die Motivation hinter dem Projekt?
   * #### Projektschnittstellen
-    * Mit welchen anderen Systemen interagiert die Anwendung (technische Schnittstellen)?
-    * Wer genehmigt das Projekt bzw. stellt Mittel zur Verfügung?
-    * Wer sind die Benutzer der Anwendung?
-    * Wem muss das Ergebnis präsentiert werden?
+    1. Mit welchen anderen Systemen interagiert die Anwendung (technische Schnittstellen)?
+    2. Wer genehmigt das Projekt bzw. stellt Mittel zur Verfügung?
+    3. Wer sind die Benutzer der Anwendung?
+    4. Wem muss das Ergebnis präsentiert werden?
   * #### Projektabgrenzung
-    * Was ist explizit nicht Teil des Projekts (insb. bei Teilprojekten)?
+    1. Was ist explizit nicht Teil des Projekts (insb. bei Teilprojekten)?
 * ### `Projektplanung`
   * #### Projektphasen
-    * In welchem Zeitraum und unter welchen Rahmenbedingungen (z.B. Tagesarbeitszeit) findet das Projekt statt?  
-    * Verfeinerung der Zeitplanung, die bereits im Projektantrag vorgestellt wurde
+    1. In welchem Zeitraum und unter welchen Rahmenbedingungen (z.B. Tagesarbeitszeit) findet das Projekt statt?  
+    2. Verfeinerung der Zeitplanung, die bereits im Projektantrag vorgestellt wurde
 Beispiel
 Tabelle 1zeigt ein Beispiel für eine grobe Zeitplanung 1.
 Eine detailliertere Zeitplanung ist in Tabelle 5in Anhang A1zu sehen.
