@@ -1,7 +1,7 @@
 
 ### (DTS) Digitales Türschild 
 
-`* **Einleitung**`
+* ` **Einleitung**`
   * Projektumfeld
     * Kurze Vorstellungdes Ausbildungsbetriebs (Geschäftsfeld, Mitarbeiterzahl usw.)
     * Werist Auftraggeber/Kunde des Projekts?
@@ -18,14 +18,14 @@
     * Wem muss das Ergebnis präsentiert werden?
   * Projektabgrenzung
     * Was ist explizit nicht Teil des Projekts (insb. bei Teilprojekten)?
-`* **Projektplanung**`
+* ` **Projektplanung**`
   * Projektphasen
     * In welchem Zeitraum und unter welchen Rahmenbedingungen (z.B. Tagesarbeitszeit) findet das Projekt statt?  
     * Verfeinerung der Zeitplanung, die bereits im Projektantrag vorgestellt wurde
 
->   * Abweichungen vom Projektantrag
->   * Ressourcenplanung
->   * Entwicklungsprozess
+   * Abweichungen vom Projektantrag
+   * Ressourcenplanung
+   * Entwicklungsprozess
 * Analysephase
   * Ist-Analyse
   * Wirtschaftlichkeitsanalyse
