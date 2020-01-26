@@ -3,8 +3,7 @@
 * Tabellenverzeichnis 
 * Verzeichnis der Listings 
 * Abkürzungsverzeichnis
-[* Einleitung](https://github.com/killuahh/D_DoorPlate/wiki#einleitung-----------------------------)
-   
+*[Einleitung](https://github.com/killuahh/D_DoorPlate/wiki#einleitung-----------------------------)
   * Projektumfeld
   * Projektziel
   * Projektbegründung
