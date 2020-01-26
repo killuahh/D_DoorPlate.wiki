@@ -5,11 +5,11 @@
  * Verzeichnis der Listings 
  * Abkürzungsverzeichnis
  1. Einleitung
-  1. Projektumfeld
-  2. Projektziel
-  3. Projektbegründung
-  4. Projektschnittstellen
-  5. Projektabgrenzung
+   1. Projektumfeld
+   2. Projektziel
+   3. Projektbegründung
+   4. Projektschnittstellen
+   5. Projektabgrenzung
  * Projektplanung121Projektphasen122Abweichungen vom Projektantrag223Ressourcenplanung224Entwicklungsprozess23Analysephase231Ist-Analyse232Wirtschaftlichkeitsanalyse2321Make or Buy-Entscheidung2322Projektkosten2323Amortisationsdauer333Nutzwertanalyse434Anwendungsfälle435Qualitätsanforderungen436Lastenheft/Fachkonzept44Entwurfsphase441Zielplattform442Architekturdesign443Entwurf der Benutzeroberfläche544Datenmodell545Geschäftslogik546Maßnahmen zur Qualitätssicherung647Pflichtenheft/Datenverarbeitungskonzept65Implementierungsphase651Implementierung der Datenstrukturen6
 DER KURZTITELDer Langtitel der ProjektdokumentationInhaltsverzeichnisDer AutorII52Implementierung der Benutzeroberfläche653Implementierung der Geschäftslogik66Abnahmephase77Einführungsphase78Dokumentation79Fazit791Soll-/Ist-Vergleich792Lessons Learned893Ausblick8Literaturverzeichnis9Eidesstattliche Erklärung10AnhangiA1Detaillierte ZeitplanungiA2Lastenheft (Auszug)iiA3Use-Case-DiagrammiiiA4Pflichtenheft (Auszug)iiiA5DatenbankmodellvA6Ereignisgesteuerte ProzessketteviA7OberflächenentwürfeviiA8Screenshots der AnwendungviiiA9Entwicklerdokumentation (Auszug)xA10Testfall und sein Aufruf auf der KonsolexiA11Klasse: ComparedNaturalModuleInformationxiiA12KlassendiagrammxivA13Benutzerdokumentation (Auszug)xv
 DER KURZTITELDer Langtitel der ProjektdokumentationAbbildungsverzeichnisDer AutorIIIAbbildungsverzeichnisAbbildung 1: Use-Case-DiagrammiiiAbbildung 2: Entity-Relationship-ModelvAbbildung 3: TabellenmodellviAbbildung 4: Prozess des Einlesens eines ModulsviAbbildung 5: Liste der Module mit FiltermöglichkeitenviiAbbildung 6: Anzeige der Übersichtsseite einzelner ModuleviiiAbbildung 7: Anzeige und Filterung der Module nach TagsviiiAbbildung 8: Liste der Module mit FiltermöglichkeitenixAbbildung 9: Auszug aus der Entwicklerdokumentation mit PHPDocxAbbildung 10: Aufruf des Testfalls auf der KonsolexiAbbildung 11: KlassendiagrammxivAbbildung 12: Auszug aus der Benutzerdokumentationxv
