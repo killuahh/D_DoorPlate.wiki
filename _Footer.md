@@ -88,14 +88,14 @@ Anhang
    Listing 2: Klasse ComparedNaturalModuleInformation
 
 ****Abkürzungsverzeichnis****
-   API:  Application Programming Interface
-   CSV:  Comma Separated Values
-   EPK:  Ereignisgesteuerte Prozesskette
-   ERM   Entity Relationship Model
-   GUI:  Graphical User Interface
-   HTML: Hypertext Markup Language
-   MVC:  Model View Controller
-   PHP:  PHP Hypertext Preprocessor
-   SQL:  Structured Query Language
-   SVN:  Subversion
-   XML:  Extensible Markup Language
+* *    API:  Application Programming Interface
+* *    CSV:  Comma Separated Values
+* *    EPK:  Ereignisgesteuerte Prozesskette
+* *    ERM   Entity Relationship Model
+* *    GUI:  Graphical User Interface
+* *    HTML: Hypertext Markup Language
+* *    MVC:  Model View Controller
+* *    PHP:  PHP Hypertext Preprocessor
+* *    SQL:  Structured Query Language
+* *    SVN:  Subversion
+* *    XML:  Extensible Markup Language
