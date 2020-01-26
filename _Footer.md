@@ -16,7 +16,7 @@
     * Wem muss das Ergebnis präsentiert werden?
   * Projektabgrenzung
     * Was ist explizit nicht Teil des Projekts (insb. bei Teilprojekten)?
-* #### `Projektplanung`
+* ### `Projektplanung`
   * Projektphasen
     * In welchem Zeitraum und unter welchen Rahmenbedingungen (z.B. Tagesarbeitszeit) findet das Projekt statt?  
     * Verfeinerung der Zeitplanung, die bereits im Projektantrag vorgestellt wurde
@@ -27,7 +27,7 @@ Eine detailliertere Zeitplanung ist in Tabelle 5in Anhang A1zu sehen.
    * Abweichungen vom Projektantrag
    * Ressourcenplanung
    * Entwicklungsprozess
-* #### `Analysephase`
+* ### `Analysephase`
   * Ist-Analyse
   * Wirtschaftlichkeitsanalyse
     * Make or Buy-Entscheidung
@@ -37,7 +37,7 @@ Eine detailliertere Zeitplanung ist in Tabelle 5in Anhang A1zu sehen.
   * Anwendungsfälle
   * Qualitätsanforderungen
   * Lastenheft/Fachkonzept
-* #### `Entwurfsphase`
+* ### `Entwurfsphase`
   * Zielplattform
   * Architekturdesign
   * Entwurf der Benutzeroberfläche
@@ -45,20 +45,20 @@ Eine detailliertere Zeitplanung ist in Tabelle 5in Anhang A1zu sehen.
   * Geschäftslogik
   * Maßnahmen zur Qualitätssicherung
   * Pflichtenheft/Datenverarbeitungskonzept
-* #### `Implementierungsphase`
+* ### `Implementierungsphase`
   * Implementierung der Datenstrukturen
   * Implementierung der Benutzeroberfläche
   * Implementierung der Geschäftslogik
-* #### `Abnahmephase`
-* #### `Einführungsphase`
-* #### `Dokumentation`
-* #### `Fazit`
+* ### `Abnahmephase`
+* ### `Einführungsphase`
+* ### `Dokumentation`
+* ### `Fazit`
   * Soll-/Ist-Vergleich
   * Lessons Learned
   * Ausblick
-* #### `Literaturverzeichnis`
-* #### `Eidesstattliche Erklärung`
-* #### `Anhang`
+* ### `Literaturverzeichnis`
+* ### `Eidesstattliche Erklärung`
+* ### `Anhang`
   * A1 Detaillierte Zeitplanung
   * A2 Lastenheft (Auszug)
   * A3 Use-Case-Diagramm
