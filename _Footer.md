@@ -20,7 +20,10 @@
   * Projektphasen
     * In welchem Zeitraum und unter welchen Rahmenbedingungen (z.B. Tagesarbeitszeit) findet das Projekt statt?  
     * Verfeinerung der Zeitplanung, die bereits im Projektantrag vorgestellt wurde
-
+Beispiel
+Tabelle 1zeigt ein Beispiel für eine grobe Zeitplanung 1.
+Eine detailliertere Zeitplanung ist in Tabelle 5in Anhang A1zu sehen.
+![](C:\Users\windl\Downloads)
    * Abweichungen vom Projektantrag
    * Ressourcenplanung
    * Entwicklungsprozess
