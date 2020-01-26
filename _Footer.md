@@ -1,40 +1,18 @@
-**Inhaltsverzeichnis**
-
- * Einleitung
- * Projektumfeld
-   * Projektziel
-   * Problembeschreibung   
- * Projektanalyse
-  * Ist-Analyse 
-  * Soll-Analyse    
- * Zeitanalyse  
-  * Ist-Analyse
- * Kostenaufstellung 
- * Projektplanung 
-  * Anforderungen    
-  * Grobkonzept    
-   * Prototyp
- * Implementierung    
-
-**Tabellenverzeichnis**
-
- * Tabelle 1: Zeitliche Soll-Planung der Projektphasen    
- * Tabelle 2: Berechnung des Gemeinkostenanteils pro Entwickler    
- * Tabelle 3: Berechnung des Gemeinkostenanteils  pro Techniker    
- * Tabelle 4: Übersicht Teilkostenanteil der Entwickler    
- * Tabelle 6: Berechnung des internen Stundensatzes  der Entwickler    
- * Tabelle 7: Berechnung des internen Stundensatzes  der Techniker  
-  
-**Abbildungsverzeichnis**
-
- * Abbildung 1 - LOLIN32 Microcontroller, Pin Mapping und Waveshare 7,5” Display-E-Paper    
- * Abbildung 2 - Fertig gelöteter Microcontroller    
- * Abbildung 4 - Female - Male Jumper Kabel    
- * Abbildung 5 - Testsketch für das Display    
- * Abbildung 6 - Das passende Board auswählen    
- * Abbildung 7 - Den COM-Port aus dem Menü Extras>Serieller Port verwendet Windows* wählen.    
- * Abbildung 8 - Hochladen und Ausführen des Programms    
- * Systemseitige Abbildung    
- * Technische Daten    
-Anhang   
-Glossar    
+### (DTS) Digitales Türschild 
+**InhaltsverzeichnisDer **
+ * Abbildungsverzeichnis
+ * Tabellenverzeichnis 
+ * Verzeichnis der Listings 
+ * Abkürzungsverzeichnis
+ 1. Einleitung
+  1. Projektumfeld
+  2. Projektziel
+  3. Projektbegründung
+  4. Projektschnittstellen
+  5. Projektabgrenzung
+ * Projektplanung121Projektphasen122Abweichungen vom Projektantrag223Ressourcenplanung224Entwicklungsprozess23Analysephase231Ist-Analyse232Wirtschaftlichkeitsanalyse2321Make or Buy-Entscheidung2322Projektkosten2323Amortisationsdauer333Nutzwertanalyse434Anwendungsfälle435Qualitätsanforderungen436Lastenheft/Fachkonzept44Entwurfsphase441Zielplattform442Architekturdesign443Entwurf der Benutzeroberfläche544Datenmodell545Geschäftslogik546Maßnahmen zur Qualitätssicherung647Pflichtenheft/Datenverarbeitungskonzept65Implementierungsphase651Implementierung der Datenstrukturen6
+DER KURZTITELDer Langtitel der ProjektdokumentationInhaltsverzeichnisDer AutorII52Implementierung der Benutzeroberfläche653Implementierung der Geschäftslogik66Abnahmephase77Einführungsphase78Dokumentation79Fazit791Soll-/Ist-Vergleich792Lessons Learned893Ausblick8Literaturverzeichnis9Eidesstattliche Erklärung10AnhangiA1Detaillierte ZeitplanungiA2Lastenheft (Auszug)iiA3Use-Case-DiagrammiiiA4Pflichtenheft (Auszug)iiiA5DatenbankmodellvA6Ereignisgesteuerte ProzessketteviA7OberflächenentwürfeviiA8Screenshots der AnwendungviiiA9Entwicklerdokumentation (Auszug)xA10Testfall und sein Aufruf auf der KonsolexiA11Klasse: ComparedNaturalModuleInformationxiiA12KlassendiagrammxivA13Benutzerdokumentation (Auszug)xv
+DER KURZTITELDer Langtitel der ProjektdokumentationAbbildungsverzeichnisDer AutorIIIAbbildungsverzeichnisAbbildung 1: Use-Case-DiagrammiiiAbbildung 2: Entity-Relationship-ModelvAbbildung 3: TabellenmodellviAbbildung 4: Prozess des Einlesens eines ModulsviAbbildung 5: Liste der Module mit FiltermöglichkeitenviiAbbildung 6: Anzeige der Übersichtsseite einzelner ModuleviiiAbbildung 7: Anzeige und Filterung der Module nach TagsviiiAbbildung 8: Liste der Module mit FiltermöglichkeitenixAbbildung 9: Auszug aus der Entwicklerdokumentation mit PHPDocxAbbildung 10: Aufruf des Testfalls auf der KonsolexiAbbildung 11: KlassendiagrammxivAbbildung 12: Auszug aus der Benutzerdokumentationxv
+DER KURZTITELDer Langtitel der ProjektdokumentationTabellenverzeichnisDer AutorIVTabellenverzeichnisTabelle 1: Grobe Zeitplanung2Tabelle 2: Kostenaufstellung3Tabelle 3: Entscheidungsmatrix5Tabelle 4: Soll-/Ist-Vergleich8Tabelle 5: Detaillierte Zeitplanungii
+DER KURZTITELDer Langtitel der ProjektdokumentationVerzeichnis der ListingsDer AutorVVerzeichnis der ListingsListing 1: TestklassexiiListing 2: Klasse ComparedNaturalModuleInformationxiv
+DER KURZTITELDer Langtitel der ProjektdokumentationAbkürzungsverzeichnisDer AutorVIAbkürzungsverzeichnisAPIApplication Programming InterfaceCSVComma Separated ValuesEPKEreignisgesteuerte ProzessketteERMEntity Relationship ModelGUIGraphical User InterfaceHTMLHypertext Markup LanguageMVCModel View ControllerPHPPHP Hypertext PreprocessorSQLStructured Query LanguageSVNSubversionXMLExtensible Markup Language
