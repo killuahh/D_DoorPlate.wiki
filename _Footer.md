@@ -1,7 +1,7 @@
 
 * ### `Einleitung                             `
   * #### Projektumfeld
-    * Kurze Vorstellungdes Ausbildungsbetriebs (Geschäftsfeld, Mitarbeiterzahl usw.)
+    - Kurze Vorstellungdes Ausbildungsbetriebs (Geschäftsfeld, Mitarbeiterzahl usw.)
     * Werist Auftraggeber/Kunde des Projekts?
   * #### Projektziel
     * Worum geht es eigentlich?
