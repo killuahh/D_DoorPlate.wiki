@@ -1,6 +1,4 @@
 
-# (DTS) Digitales Türschild 
-
 * #### ` Einleitung`
   * Projektumfeld
     * Kurze Vorstellungdes Ausbildungsbetriebs (Geschäftsfeld, Mitarbeiterzahl usw.)
