@@ -48,19 +48,19 @@
 Literaturverzeichnis
 Eidesstattliche Erklärung
 Anhang
-   A1 Detaillierte Zeitplanung
-   A2 Lastenheft (Auszug)
-   A3 Use-Case-Diagramm
-   A4 Pflichtenheft (Auszug)
-   A5 Datenbankmodell
-   A6 Ereignisgesteuerte Prozesskette
-   A7 Oberflächenentwürfe 
-   A8 Screenshots der Anwendung
-   A9 Entwicklerdokumentation (Auszug)
-   A10 Testfall und sein Aufruf auf der Konsole
-   A11 Klasse: ComparedNaturalModuleInformation
-   A12 Klassendiagramm
-   A13 Benutzerdokumentation (Auszug)
+    * A1 Detaillierte Zeitplanung
+    * A2 Lastenheft (Auszug)
+    * A3 Use-Case-Diagramm
+    * A4 Pflichtenheft (Auszug)
+    * A5 Datenbankmodell
+    * A6 Ereignisgesteuerte Prozesskette
+    * A7 Oberflächenentwürfe 
+    * A8 Screenshots der Anwendung
+    * A9 Entwicklerdokumentation (Auszug)
+    * A10 Testfall und sein Aufruf auf der Konsole
+    * A11 Klasse: ComparedNaturalModuleInformation
+    * A12 Klassendiagramm
+    * A13 Benutzerdokumentation (Auszug)
 
 ****Abbildungsverzeichnis****
    Abbildung 1:  Use-Case-Diagramm
