@@ -2,8 +2,7 @@
 * ### `Einleitung`
     Die folgende Projektdokumentation schildert den Ablauf des IHK-Abschlussprojektes, welches der Autor im Rahmen seiner        
     Ausbildung zum Fachinformatiker Anwendungsentwicklung durchgeführt hat. Der Ausbildungsbetrieb ist die Worlée
-    naturProdukte GmbH, im Folgenden Worlee genannt, ein mittelgroßes Familienunternehmen mit Fokus auf den Lebensmittel.  
-    Worlee ist unter anderem zuständig für Natur, Kosmetik und Chemieprodukte.      
+    naturProdukte GmbH, im Folgenden Worlee genannt, ein mittelgroßes Familienunternehmen mit Fokus auf den Lebensmittel.  Worlee ist unter anderem zuständig für Natur, Kosmetik und Chemieprodukte.      
   * #### Projektumfeld
   * #### Projektziel
   * #### Projektbegründung 
